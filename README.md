@@ -12,7 +12,7 @@
 
 ### ☾  Find your semester
 
-The folders are ready. I’ll add course notes as I go.
+I keep my course notes here, sorted by year and semester.
 
 | Year | Semester 1 | Semester 2 | Semester 3 |
 | :--- | :--- | :--- | :--- |
@@ -25,4 +25,4 @@ The folders are ready. I’ll add course notes as I go.
 
 Try one question with your notes closed. Mark the first line where you get stuck and bring that attempt to class. It’s much easier to ask about one step than a whole chapter.
 
-[More tips for juniors](https://github.com/Sweyynotes/senior-notes/tree/main/advice) · [Report a mistake](https://github.com/Sweyynotes/senior-notes/issues/new)
+[More study tips](https://github.com/Sweyynotes/senior-notes/tree/main/advice) · [Report a mistake](https://github.com/Sweyynotes/senior-notes/issues/new)

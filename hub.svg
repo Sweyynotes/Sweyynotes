@@ -1,7 +1,7 @@
 <svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1000 410">
 <style>.float,.book,.star,.eyes{transform-box:fill-box;transform-origin:center}@media(prefers-reduced-motion:no-preference){.float{animation:bob 3s infinite ease-in-out}.star{animation:spin 12s linear infinite}.eyes{animation:blink 4s infinite}}@keyframes bob{50%{transform:translateY(-8px) rotate(2deg)}}@keyframes spin{to{transform:rotate(360deg)}}@keyframes blink{47%,53%{transform:scaleY(1)}50%{transform:scaleY(.08)}}</style>
 <rect width="1000" height="410" rx="24" fill="#fffbef"/>
-<g fill="#252139"><text x="48" y="65" font-family="monospace" font-weight="bold" font-size="17" letter-spacing="2">FROM A SENIOR • FOR JUNIORS</text>
+<g fill="#252139"><text x="48" y="65" font-family="monospace" font-weight="bold" font-size="17" letter-spacing="2">SWEYY’S STUDY SPACE</text>
 <g font-family="Georgia,serif" font-size="103" letter-spacing="-5"><text x="43" y="181">My Notes</text><text x="43" y="280" font-style="italic" fill="#7048cb">Hub.</text></g>
 <path d="M48 300Q133 289 238 300" stroke="#ff926e" stroke-width="5" fill="none"/>
 <text x="48" y="359" font-family="Georgia,serif" font-size="25">Course notes, revision &amp; study tips</text></g>
