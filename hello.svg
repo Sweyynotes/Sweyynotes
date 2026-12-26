@@ -1,0 +1,8 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 840 104">
+<style>
+@keyframes hop{50%{transform:translateY(-6px)}}@keyframes blink{48%,54%{transform:scaleY(1)}51%{transform:scaleY(.12)}}@keyframes glow{50%{opacity:.3}}@keyframes type{from{width:0}}
+@media(prefers-reduced-motion:no-preference){.cat{animation:hop 2s infinite}.eyes{transform-origin:0 51px;animation:blink 3s infinite}.heart{animation:glow 1.4s infinite}rect{animation:type 1.4s steps(16)}}
+</style><clipPath id="c"><rect width="425" height="100"/></clipPath>
+<g transform="translate(206 0)" clip-path="url(#c)"><text x="0" y="62" font-family="monospace" font-weight="bold" font-size="40" fill="#a459ed">Hi, I'm Sweyy!</text></g>
+<g class="cat"><g transform="translate(564 0)" fill="#ffb566" stroke="#582e53" stroke-width="3" stroke-linejoin="round"><path d="M0 55V21H6L19 33H39L52 21H58V55H54V63H47V67H11V63H4V55Z"/><path d="M23 34v7m7-7v9m7-9v7" stroke="#df7841"/><path class="eyes" d="M15 46v8m28-8v8" stroke-width="5"/><path d="M24 56q2 5 5 0 3 5 5 0" fill="none"/><path d="M7 56h7m30 0h7" stroke="#fa7981"/></g><path class="heart" fill="#f079ac" d="M626 24v-9h8v4h4v-4h8v9l-10 10Z"/></g>
+</svg>
