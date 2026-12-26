@@ -1,10 +1,8 @@
-[![Sweyy Notes • A ginger kitten in lavender headphones at a sunset study desk](desk.png)](https://sweyynotes.github.io/senior-notes/)
+[![My Notes Hub — open the study site](hub.svg)](https://sweyynotes.github.io/senior-notes/)
 
-![Hi, I'm Sweyy!](hello.svg)
+### Pick your year
 
-<p align="center"><b>From a senior to my juniors 🐾</b></p>
-
-I’m collecting my notes here so you can find the right semester without scrolling through a year of group chats. My orange study buddy is on keyboard duty.
+<a href="https://github.com/Sweyynotes/senior-notes/tree/main/year-1"><img width="24%" alt="Year 1" src="year1.svg"></a> <a href="https://github.com/Sweyynotes/senior-notes/tree/main/year-2"><img width="24%" alt="Year 2" src="year2.svg"></a> <a href="https://github.com/Sweyynotes/senior-notes/tree/main/year-3"><img width="24%" alt="Year 3" src="year3.svg"></a> <a href="https://github.com/Sweyynotes/senior-notes/tree/main/year-4"><img width="24%" alt="Year 4" src="year4.svg"></a> 
 
 <p align="center">
 <a href="https://sweyynotes.github.io/senior-notes/"><img alt="Open study site" src="study.svg"></a>
