@@ -20,6 +20,12 @@ I keep my course notes here, sorted by year and semester.
 | **Year 2** | [Y2 · S1](https://github.com/Sweyynotes/senior-notes/tree/main/year-2/sem-1) | [Y2 · S2](https://github.com/Sweyynotes/senior-notes/tree/main/year-2/sem-2) | [Y2 · S3](https://github.com/Sweyynotes/senior-notes/tree/main/year-2/sem-3) |
 | **Year 3** | [Y3 · S1](https://github.com/Sweyynotes/senior-notes/tree/main/year-3/sem-1) | [Y3 · S2](https://github.com/Sweyynotes/senior-notes/tree/main/year-3/sem-2) | [Y3 · S3](https://github.com/Sweyynotes/senior-notes/tree/main/year-3/sem-3) |
 
+### 🌙 FocusKitty
+
+Study with Mochi on a moonlit rooftop. Each finished session lights a star you can revisit to see what you worked on.
+
+[Start a focus session](https://sweyynotes.github.io/FocusKitty/) · [Explore the code](https://github.com/Sweyynotes/FocusKitty)
+
 ### ✧  Before your next tutorial
 
 Try one question with your notes closed. Mark the first line where you get stuck and bring that attempt to class. It’s much easier to ask about one step than a whole chapter.
